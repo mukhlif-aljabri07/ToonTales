@@ -1,0 +1,326 @@
+/* Header Base Styles */
+.header {
+  width: 100%;
+  height: 70px;
+  background: #ffffff;
+  position: relative;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.07);
+  z-index: 1000;
+}
+
+.header-fixed {
+  top: 0;
+  left: 0;
+}
+
+.header-static {
+  position: relative;
+}
+
+/* Header Container */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left: Logo */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  padding: 5px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.logo-link:hover {
+    transform: scale(1.05);
+}
+
+.header-logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Center: Navigation Links */
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0 0px;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #555;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #28A745;
+}
+
+.nav-link.active {
+  color: #28A745;
+  font-weight: 600;
+}
+
+.nav-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+/* Right: Cart, User, Logout */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+/* Cart Button */
+.cart-button {
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+}
+
+.cart-button:hover {
+  color: #28A745;
+}
+
+.cart-icon {
+  font-size: 1.2rem;
+}
+
+.cart-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff4757;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 600;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* User Profile */
+.user-profile {
+  display: flex;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #28A745, #20c997);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.user-avatar:hover {
+  transform: scale(1.05);
+}
+
+/* Logout Button */
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 1px solid #000000;
+  color: #000000;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+  background: #28A745;
+  color: white;
+}
+
+.logout-icon {
+  font-size: 1rem;
+}
+
+.logout-text {
+  display: inline;
+}
+
+/* Auth Buttons (when not logged in) */
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.login-button,
+.signup-button {
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  white-space: nowrap;
+}
+
+.login-button {
+  background: transparent;
+  color: #28A745;
+  border: 1px solid #28A745;
+}
+
+.login-button:hover {
+  background: #28A745;
+  color: white;
+}
+
+.signup-button {
+  background: #28A745;
+  color: white;
+  border: 1px solid #28A745;
+}
+
+.signup-button:hover {
+  background: #218838;
+  border-color: #218838;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .header-center {
+    gap: 15px;
+    margin: 0 10px;
+  }
+  
+  .nav-link {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    height: 60px;
+    padding: 0 15px;
+  }
+  
+  .header-center {
+    gap: 10px;
+  }
+  
+  .nav-link span {
+    display: none;
+  }
+  
+  .nav-link {
+    padding: 8px;
+    font-size: 0;
+  }
+  
+  .nav-icon {
+    font-size: 1.2rem;
+  }
+  
+  .logout-text {
+    display: none;
+  }
+  
+  .logout-button {
+    padding: 8px;
+  }
+  
+  .cart-button {
+    padding: 6px;
+  }
+  
+  .auth-buttons {
+    gap: 8px;
+  }
+  
+  .login-button,
+  .signup-button {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-center {
+    gap: 5px;
+    margin: 0 5px;
+  }
+  
+  .nav-link {
+    padding: 6px;
+  }
+  
+  .nav-icon {
+    font-size: 1rem;
+  }
+  
+  .user-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 0.8rem;
+  }
+  
+  .auth-buttons {
+    gap: 5px;
+  }
+  
+  .login-button,
+  .signup-button {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+}

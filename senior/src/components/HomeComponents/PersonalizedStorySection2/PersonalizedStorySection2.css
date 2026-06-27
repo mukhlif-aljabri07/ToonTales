@@ -1,0 +1,153 @@
+.personalized-section {
+  width: 95%;
+  padding: 30px 30px;
+  margin: 20px auto;
+
+  text-align: center;
+}
+
+.personalized-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+/* LEFT */
+.personalized-left h2 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+
+
+.personalized-btn {
+  padding: 14px 36px;
+  border-radius: 8px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.personalized-btn:hover {
+  background: #8c633e;
+}
+
+/* CHILD CIRCLE */
+.child-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 24px;
+  border: 4px solid white;
+}
+
+.child-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT */
+.personalized-right {
+  display: flex;
+  justify-content: center;
+}
+
+/* SLIDER */
+.comparison-slider {
+  position: relative;
+  width: 520px;
+  height: 320px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.images-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.comparison-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.before-image {
+  z-index: 1;
+}
+
+.after-image {
+  z-index: 2;
+}
+
+/* SLIDER CONTROL */
+.slider-control {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+
+.slider-line {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 3px;
+  background: white;
+  transform: translateX(-50%);
+}
+
+.slider-handle {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  pointer-events: none;
+}
+
+.slider-control input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .personalized-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .personalized-right {
+    margin-top: 40px;
+  }
+
+  .comparison-slider {
+    width: 100%;
+    max-width: 420px;
+    height: 260px;
+  }
+
+  .child-avatar {
+    margin: 0 auto 24px;
+  }
+}

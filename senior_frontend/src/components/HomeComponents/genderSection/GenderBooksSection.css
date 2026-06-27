@@ -1,0 +1,76 @@
+/* ===== SECTION ===== */
+.ww-gender-section {
+  width: 100%;
+  padding: 40px 0;
+  background: #ffffff;
+}
+
+/* ===== HEADER ===== */
+.ww-gender-header {
+  max-width: 1400px;
+  margin: 0 auto 40px;
+  padding: 0 40px; /* same as personalize books */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.ww-gender-header h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2a2a2a;
+}
+
+/* ===== VIEW ALL LINK ===== */
+.ww-view-all {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.2s ease;
+  text-decoration: none;
+}
+
+.ww-view-all:hover {
+  color: #218838;
+  transform: translateX(2px);
+}
+
+/* ===== GRID ===== */
+.ww-books-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .ww-gender-header,
+  .ww-books-grid {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ww-gender-header {
+    padding: 0 20px;
+  }
+
+  .ww-books-grid {
+    padding: 0 20px;
+    gap: 28px;
+  }
+
+  .ww-gender-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .ww-view-all {
+    font-size: 0.9rem;
+  }
+}

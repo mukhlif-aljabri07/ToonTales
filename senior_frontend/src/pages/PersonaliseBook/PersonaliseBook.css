@@ -1,0 +1,158 @@
+.personalise-page {
+  max-height: 100vh;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Title */
+.personalise-page h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2a2a2a;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Layout */
+.personalise-layout {
+  width: 100%;
+  max-width: 950px; /* bigger */
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 60px;
+  align-items: stretch; /* same height */
+}
+
+/* LEFT: FORM */
+.personalise-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 24px;
+}
+
+/* Labels */
+.personalise-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  
+  font-weight: 500;
+  color: #333;
+  gap: 8px;
+}
+
+/* Inputs */
+.personalise-form input[type="text"],
+.personalise-form input[type="file"] {
+  padding: 16px 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  outline: none;
+}
+
+.personalise-form input:focus {
+  border-color: #28a745;
+}
+
+/* Child photo preview */
+.image-preview {
+  margin-top: 12px;
+}
+
+.image-preview img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid #eee;
+}
+/* Drop area for photo upload */
+.drop-area {
+  width: 100%;
+  height: 160px;
+  border: 2px dashed #28a745;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-align: center;
+  padding: 12px;
+  transition: 0.2s ease;
+  background: #f8faff;
+}
+
+.drop-area p {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.drop-area:hover {
+  background: #f1f6ff;
+}
+
+.drop-area img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid #eee;
+}
+
+/* Continue button */
+.continue-btn {
+  margin-top: 14px;
+  
+  padding: 16px 40px;
+  background: #28a745;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  width: fit-content;
+}
+
+.continue-btn:hover {
+  background: #218838;
+}
+
+/* RIGHT: BOOK IMAGE */
+.personalise-photo {
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+/* Image fills full column */
+.personalise-photo img {
+  width: 100%;
+  height: 90%;
+  object-fit: cover; /* fills div */
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .personalise-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .personalise-photo img {
+    height: 320px;
+  }
+}

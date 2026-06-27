@@ -1,0 +1,132 @@
+.site-footer {
+  background: #f9fafb;
+  padding: 60px 20px 20px;
+  font-family: 'Poppins', sans-serif;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 40px;
+}
+
+/* BRAND */
+.footer-logo {
+  height: 62px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* LINKS */
+.footer-links h4 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.footer-links a {
+  display: block;
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #218838;
+}
+
+/* NEWSLETTER */
+.footer-newsletter h4 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.footer-newsletter p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.newsletter-input {
+  display: flex;
+  gap: 8px;
+}
+
+.newsletter-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.newsletter-input input:focus {
+  border-color: #218838;
+}
+
+.newsletter-input button {
+  padding: 12px 18px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.newsletter-input button:hover {
+  background: #218838;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* SOCIAL ICONS (replaces emoji spans) */
+.footer-socials {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-socials svg {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-socials svg:hover {
+  transform: translateY(-2px);
+  color: #218838;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

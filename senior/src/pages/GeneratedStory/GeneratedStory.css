@@ -1,0 +1,144 @@
+/* ===============================
+   RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   BASE
+================================ */
+.story-wrapper {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  padding: 20px 0 120px;
+}
+
+/* ===============================
+   MAIN LAYOUT
+================================ */
+.book-layout {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 150px 1fr; /* smaller index */
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* ===============================
+   LEFT INDEX
+================================ */
+.page-index {
+  position: sticky;
+  top: 0; /* start from very top */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.index-item {
+  cursor: pointer;
+}
+
+.index-number {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.index-item img {
+  width: 100%;
+  height: 64px;
+  object-fit: contain;
+  border: 1px solid #eaeaea;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+/* ===============================
+   RIGHT PAGES
+================================ */
+.story-pages {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* COVER PAGE */
+.cover {
+  display: flex;
+  justify-content: center;
+}
+
+.cover img {
+  width: 100%;
+  max-width: 520px;
+  height: 580px;
+  object-fit: contain;
+}
+
+/* PAGE PAIRS */
+.page-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 0;
+}
+
+.page-pair img {
+  width: 100%;
+  height: auto;        /* 🔑 KEY FIX */
+  object-fit: contain;
+  display: block;
+}
+/* ===============================
+   ADD TO CART
+================================ */
+.cart-btn {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 16px 30px;
+  background: #28a745;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .book-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .page-index {
+    position: relative;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .index-item {
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-pair img {
+    height: 360px;
+  }
+
+  .cover img {
+    height: 400px;
+  }
+}

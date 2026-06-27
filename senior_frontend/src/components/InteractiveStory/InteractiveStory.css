@@ -1,0 +1,182 @@
+.interactive-story-app {
+  min-height: 100vh; /* ensures at least full viewport, but allows scrolling if content is taller */
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  position: relative;
+}
+
+/* Background Video */
+.interactive-story-background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.interactive-story-video-element {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.interactive-story-video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 0;
+}
+
+/* Main Content */
+.interactive-story-main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 1;
+  padding: 40px 20px;
+}
+
+/* Scene Wrapper: Image left, text right */
+/* Scene Wrapper: Image left, text right */
+.interactive-story-scene-wrapper {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Left Image - Fixed size container */
+.interactive-story-image-container {
+  flex: 0 0 450px; /* fixed width */
+  height: 600px;   /* fixed height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.interactive-story-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* scale image to fit container without distortion */
+  border-radius: 12px;
+}
+
+/* Right Text & Choices */
+.interactive-story-text-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 20px;
+  color: #fff;
+}
+
+.interactive-story-text-wrapper h1 {
+  font-size: 2em;
+}
+
+.interactive-story-text {
+  font-size: 1.2em;
+  line-height: 1.8;
+}
+
+/* Choice Cards (with images) */
+.interactive-story-choices-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.interactive-story-choice-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease;
+}
+
+.interactive-story-choice-card:hover {
+  transform: translateY(-3px);
+}
+
+.interactive-story-choice-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.interactive-story-choice-info {
+  padding: 10px;
+  text-align: center;
+}
+
+.interactive-story-choice-info h3 {
+  margin: 5px 0;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.interactive-story-choice-info p {
+  font-size: 0.95em;
+  color: #555;
+}
+
+/* Ending Buttons */
+.interactive-story-ending-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.interactive-story-restart-btn,
+.interactive-story-home-btn {
+  padding: 12px 20px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.interactive-story-restart-btn {
+  background-color: #e74c3c;
+}
+
+.interactive-story-home-btn {
+  background-color: #3498db;
+}
+
+.interactive-story-restart-btn:hover {
+  background-color: #c0392b;
+}
+
+.interactive-story-home-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .interactive-story-scene-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .interactive-story-choices-grid {
+    grid-template-columns: 1fr;
+  }
+}

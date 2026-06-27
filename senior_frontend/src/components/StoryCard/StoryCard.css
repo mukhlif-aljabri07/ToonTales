@@ -1,0 +1,235 @@
+.story-card-cover-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  min-height: 120px; /* Ensure container has height even when loading */
+}
+
+.story-card-cover-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.story-card:hover .story-card-cover-image {
+  transform: scale(1.1);
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.story-card-image-loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9em;
+  z-index: 1;
+}
+
+.story-card-cover-placeholder {
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9em;
+  text-align: center;
+  padding: 10px;
+}
+
+.story-card-error-text {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.7em;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* Rest of your existing CSS remains the same */
+.story-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.story-card-background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.story-card-video-element {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.story-card:hover .story-card-video-element {
+  transform: scale(1.05);
+}
+
+.story-card-video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.6) 0%,
+    rgba(0, 0, 0, 0.4) 50%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+  z-index: 1;
+}
+
+.story-card-fallback-background {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.story-card-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 30px;
+}
+
+.story-card-info {
+  text-align: center;
+}
+
+.story-card-title {
+  color: #ffffff;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+}
+
+.story-card-description {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95em;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.story-card-button {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.story-card-button:hover {
+  background: linear-gradient(135deg, #c0392b, #a93226);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .story-card {
+    height: 350px;
+  }
+  
+  .story-card-content {
+    padding: 20px;
+  }
+  
+  .story-card-cover-image {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .story-card-cover-placeholder {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .story-card-title {
+    font-size: 1.3em;
+  }
+  
+  .story-card-description {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+  .story-card {
+    height: 300px;
+  }
+  
+  .story-card-content {
+    padding: 15px;
+  }
+  
+  .story-card-cover-image {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .story-card-cover-placeholder {
+    width: 80px;
+    height: 80px;
+    font-size: 0.8em;
+  }
+  
+  .story-card-title {
+    font-size: 1.2em;
+  }
+  
+  .story-card-description {
+    font-size: 0.85em;
+    margin-bottom: 15px;
+  }
+  
+  .story-card-button {
+    padding: 10px 25px;
+    font-size: 0.9em;
+  }
+}

@@ -1,0 +1,78 @@
+.ww-books-section {
+  width: 100%;
+  padding: 20px 0; 
+  background: #ffffff;
+}
+
+/* ===== HEADER ===== */
+.ww-books-header {
+  max-width: 1400px;
+  margin: 0 auto 10px;
+  padding: 0 40px; /* same rhythm as hero */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+    padding-bottom: 20px;
+
+}
+
+.ww-books-header h2 {
+  font-size: 1.9rem;
+  font-weight: 400;
+  color: #000000;
+}
+
+
+.ww-view-all {
+  padding: 10px 10px;
+  font-size: 0.8rem;
+  font-weight:600;
+  color: #ffffff;
+
+  background-color: #28a745; /* green button */
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ww-view-all:hover {
+  transform: translateX(2px);
+}
+
+/* ===== GRID ===== */
+.ww-books-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .ww-books-header,
+  .ww-books-grid {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ww-books-header {
+    padding: 0 20px;
+  }
+
+  .ww-books-grid {
+    padding: 0 20px;
+    gap: 28px;
+  }
+
+  .ww-books-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .ww-view-all {
+    font-size: 0.9rem;
+  }
+}
